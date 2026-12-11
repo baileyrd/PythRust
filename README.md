@@ -15,3 +15,9 @@ Python's surface, Rust's guarantees. Code starts loose (inferred, Python-feeling
 - Research (decided 2026-10-25): [backend](docs/research/backend.md), [ownership](docs/research/ownership.md), [pause and shared syntax](docs/research/concurrency-syntax.md), [IR](docs/research/ir.md); M6b (decided 2026-10-31): [Rust interop](docs/research/rust-interop.md)
 
 Layout: `crates/pythrust-compiler` (compiler, written in Rust), `crates/pythrust-rt` (runtime linked into native programs), `docs/` (design and roadmap).
+
+## Capabilities
+
+- `pythrust-check`: Checks Python-like source without running it
+- `pythrust-interpreter`: Interprets Pythrust programs
+- `pythrust-native`: Compiles Pythrust programs to native executables
